@@ -1,0 +1,15 @@
+#Use these commands after cloning the project:
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+
+#If you use BMI and session tables too, run:
+php artisan session:table
+php artisan migrate
+
+#And if you want sample data:
+php artisan db:seed
+
+#The new setup will create the tables by running:
+php artisan migrate
